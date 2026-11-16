@@ -1,0 +1,70 @@
+arquivo gerado pelo Google Colab: fundamentos_python.ipynb
+
+print("Olá mundo!!")
+
+nome = "Gustavo Barbosa"
+
+ano = 2026
+
+print(nome)
+
+print(ano)
+
+print(type(ano))
+
+nota = 8
+
+if nota >= 7:
+  print("Aprovado")
+else:
+  print("Reprovado")
+  
+idade = input("Digite sua idade: ") --> o input padrão salva o dado como texto
+
+idade = int(input("Digite sua idade: ")) --> o int antes do input converte o valor que virá na tag input para numérico (inteiro)
+
+if idade < 18:
+  print("Você é menor de idade.")
+elif idade == 18:
+  print("Você tem exatamente 18 anos.")
+else:
+  print("Você é maior de idade")
+  
+'''
+	Classificação de Notas - Atividade Supervisionada
+
+Desenvolva um if/else, utilizando a estrutura do bloco anterior.
+Utilize FLOAT, ao invés de INT.
+'''
+
+notaAtv = float(input("Digite a nota do aluno: "))
+
+print(type(notaAtv))
+
+if notaAtv < 5:
+  print("Você está reprovado.")
+elif notaAtv == 5:
+  print("Você está de recuperação.")
+else:
+  print("Você está aprovado.")
+  
+'''
+	Jogo de Adivinhação
+'''
+
+import random
+
+numero_secreto = random.randint(1, 10)
+
+tentativa = None;
+
+while tentativa != numero_secreto:
+  tentativa = int(input("Digite um número de 1 a 10: "))
+  
+  if tentativa < numero_secreto:
+    print("O número é maior")
+  elif tentativa > numero_secreto:
+    print("O número é menor")
+  else:
+    print("Você acertou.")
+    
